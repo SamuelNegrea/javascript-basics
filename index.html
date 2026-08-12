@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <link rel="stylesheet" href="style.css">
+    <title>Javascript</title>
+  </head>
+  <script>
+    function miaFunzione(){
+      document.getElementById("demo7").innerHTML = "Paragrafo cambiato.";
+    }
+  </script>
+  <body>
+      <h1>Display Data e Ora</h1>
+
+      <button type="button" onclick="document.getElementById('demo').innerHTML = Date()">
+        Premi qui per visualizzare Data e Ora</button>
+
+      <p id="demo"></p>
+
+      <h2>Cosa può fare Javascript?</h2>
+
+      <p id="demo2">Javascript può cambiare il contenuto HTML<p>
+        <button type="button" onclick='document.getElementById("demo2").innerHTML = "Hello Javascipt!"'>Cliccami</button>
+
+
+        <p style="margin-top: 60px;">Javascript può cambiare valori di attributi HTML</p>
+        <p>In questo caso Javascript cambia il valore del src (source) di un'immagine</p>
+
+        <img id="myImage" src="pic_bulboff.gif">
+
+<table>
+  <tr>
+        <td>
+
+        <button onclick="document.getElementById('myImage').src='pic_bulbon.gif'">Accendi la lampadina</button>
+</td>
+<td>
+        <button class="secondo_bottone" onclick="document.getElementById('myImage').src='pic_bulboff.gif'">Spegni la lampadina</button>
+
+        </td>
+  </tr>
+</table>
+
+<p id="demo3">Javascript può cambiare lo stile di un elemento HTML</p>
+<button type="button" onclick="document.getElementById('demo3').style.fontSize='35px'">Cliccami</button>
+
+<p id="demo4">Jaascript può nascondere un elemento HTML</p>
+<button type="button" onclick="document.getElementById('demo4').style.display='none'">Cliccami</button>
+
+<p>Javascript può mostrare elementi HTML nascosti</p>
+
+<p id="demo5" style="display:none">Hello Javascript!</p>
+<button type="button" onclick="document.getElementById('demo5').style.display='block'">Cliccami</button>
+
+<script>
+  document.getElementById('demo6').innerHTML = "Il mio primo Javascript";
+</script>
+
+<h2>Demo Javascript nel Head</h2>
+<p id="demo7">Un paragrafo</p>
+<button type="button" onclick="miaFunzione()">Prova la funzione</button>
+
+<h2>Demo Javascript nel Body</h2>
+
+<p id="demo8">Un paragrafo</p>
+<button type="button" onclick="laMiaFunzione()">Prova la funzione</button>
+
+<script>
+  function laMiaFunzione(){
+    document.getElementById("demo8").innerHTML = "Paragrafo cambiato.";
+  }
+</script>
+
+
+<script src="myScript.js"></script>
+
+<h2>Demo Javascript con file esterno</h2>
+<p id="demo9">Un paragrafo</p>
+<button type="button" onclick="funzioneInFileEsterno()">Prova la funzione</button>
+
+
+<p id="demo10"></p>
+
+<script>
+  document.getElementById("demo10").innerHTML = 5 + 6;
+</script>
+
+<p>Calcolo usando Document Write</p>
+
+<script>
+  document.write(5 + 6);
+</script>
+
+<p>Calcolo usando Window Alert</p>
+<script>
+  //window.
+  alert(5 + 6);
+</script>
+
+<button onclick="window.print()">Stampa questa pagina</button>
+
+<p>Un <b>programma Javascript</b> è una lista di <b> istruzioni</b> che vengono eseguite da un computer</p>
+
+<p id="demo11"></p>
+
+<script>
+
+  let x, y, z; //statement 1
+  x = 5; //statement 2
+  y = 6; //statement 3
+  z = x + y; //statement 4
+
+  document.getElementById("demo11").innerHTML = "The value of Z is " + z + ".";
+
+  document.getElementById("demo12").innerHTML = "Hello Dolly";
+
+</script>
+
+
+<p id="demo13"></p>
+
+<script>
+  let a, b, c;
+  a = 5;
+  b = 6;
+  c = a + b;
+  document.getElementById("demo13").innerHTML = c;
+</script>
+
+
+<p id="demo14"></p>
+
+<script>
+  let a, b, c;
+  a = 5; b = 6; c = a + b;
+  document.getElementById("demo14").innerHTML = c;
+  </script>
+
+<p id="demo15"></p>
+
+<script>
+  let carName = "Volvo";
+  document.getElementById("demo15").innerHTML = carName;
+</script>
+
+
+<p id="demo16"></p>
+
+<script>
+  let person = "John Doe",
+  carName = "Volvo",
+  price = 200;
+  document.getElementById("demo16").innerHTML = carName;
+</script>
+
+<p>Una variabile senza un valore ha il valore:</p>
+<p id="demo17"></p>
+
+<script>
+  let carName;
+  document.getElementById("demo17").innerHTML = carName;
+</script>
+
+<p>Il risultato di aggiungere "5" + 2 + 3 è:</p>
+<p id="demo18"></p>
+
+<script>
+  let x = "5" + 2 + 3;
+  document.getElementById("demo18").innerHTML = x;
+</script>
+
+
+<p>IL risultato di aggiungere 2 + 3 + "5" è:</p>
+<p id="demo 19"></p>
+
+<script>
+  let x = 2 + 3 + "5";
+  document.getElementById("demo19").innerHTML = x;
+</script>
+
+
+<p>La proprietà length restituisce la lunghezza di una stringa: </p>
+<p id="demo20"></p>
+<script>
+  let text = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
+  document.getElementById("demo20").innerHTML = text.length;
+</script>
+
+
+<p>Il metodo slice() estrae una parte di una stringa e ne restituisce le parti estratte in una nuova stringa: </p>
+<p>Apple, Banana, Kiwi &nbsp slice(7, 13)</p>
+<p id="demo21"></p>
+
+<script>
+  let str = "Apple, Banana, Kiwi";
+  document.getElementById("demo21").innerHTML = str.slice(7, 13);
+</script>
+
+
+<p>Il metodo substring() estrae una parte di una stringa e ne restituisce le parti estratte in una nuova stringa: </p>
+<p id="demo22"></p>
+
+<script>
+let str = "Apple, Banana, Kiwi";
+document.getElementById("demo22").innerHTML = str.substring(7,13);
+</script>
+
+
+
+<p>Sostituisci "Microsoft" con "W3Schools" nel paragrafo sottostante:</p>
+
+<button onclick="questaMiaFunzione()">Prova</button>
+
+<p id="demo23">Si prega di consultare Microsoft!</p>
+
+<script>
+function questaMiaFunzione() {
+  let text = document.getElementById("demo23").innerHTML;
+  document.getElementById("demo23").innerHTML =
+  text.replace("Microsoft","W3Schools");
+}
+</script>
+
+<br>
+
+<p>Converti stringa a upper case:</p>
+
+<button onclick="myFunction()">Converti</button>
+
+<p id="demo24">Ciao Mondo!</p>
+
+<script>
+function myFunction() {
+  let text = document.getElementById("demo24").innerHTML;
+  document.getElementById("demo24").innerHTML =
+  text.toUpperCase();
+}
+</script>
+
+<br>
+
+<p>Converti stringa a lower case:</p>
+
+<button onclick="mySecondFunction()">prova</button>
+
+<p id="demo25">CIAO MONDO!</p>
+
+<script>
+function mySecondFunction() {
+  let text = document.getElementById("demo25").innerHTML;
+  document.getElementById("demo25").innerHTML =
+  text.toLowerCase();
+}
+</script>
+
+
+<p>Il metodo concat() unisce due o più stringhe:</p>
+
+<p id="demo26"></p>
+
+<script>
+let text1 = "Ciao";
+let text2 = "Mondo!";
+let text3 = text1.concat(" ",text2);
+document.getElementById("demo26").innerHTML = text3;
+</script>
+
+
+<h2>Il Metodo trim()</h2>
+
+<p id="demo27"></p>
+
+<script>
+let txt1 = "     Hello World!     ";
+let txt2 = text1.trim();
+
+document.getElementById("demo27").innerHTML = "Length txt1=" + text1.length + "<br>Length2 txt2=" + text2.length;
+</script>
+
+
+<p>Il metodo padStart() imbottiglia una stringa con un'altra stringa:</p>
+
+<p id="demo28"></p>
+
+<script>
+let testo = "5";
+document.getElementById("demo28").innerHTML = text.padStart(4,"x");
+</script>
+
+
+<p>Il metodo padStart() imbottiglia una stringa con un'altra stringa:</p>
+
+<p id="demo29"></p>
+
+<script>
+let numb = 5;
+let testo2 = numb.toString();
+document.getElementById("demo29").innerHTML = testo2.padStart(4,0);
+</script>
+
+
+<p>Il metodo indexOf() restituisce la posizione della prima occorrenza di un testo specificato:</p>
+
+<p id="demo30"></p>
+
+<script>
+let stringa = "Please locate where 'locate' occurs!";
+document.getElementById("demo30").innerHTML = stringa.indexOf("locate");
+</script>
+
+
+<p>Entrambi indexOf(), e lastIndexOf() ritornano -1 se il testo non è trovato:</p>
+
+<p id="demo31"></p>
+
+<script>
+let stringa2 = "Please locate where 'locate' occurs!";
+document.getElementById("demo31").innerHTML = stringa2.indexOf("John");
+</script>
+
+
+<p>Il metodo indexOf() accetta un secondo parametro come posizione di inizio ricerca:</p>
+
+<p id="demo32"></p>
+
+<script>
+let stringa3 = "Please locate where 'locate' occurs!";
+document.getElementById("demo32").innerHTML = stringa3.indexOf("locate",10);
+</script>
+
+
+<p>Il metodo lastIndexOf() accetta un secondo parametro come posizione di inizio ricerca.</p>
+<p>Ricorda che il metodo lastIndexOf() cerca all'indietro,quindi la posizione 15 significa che inizia a cercare dalla posizione 15, e cerca fino all'inizio.</p>
+
+
+<p id="demo33"></p>
+
+<script>
+let stringa4 = "Please locate where 'locate' occurs!";
+document.getElementById("demo33").innerHTML = stringa4.lastIndexOf("locate", 15);
+</script>
+
+
+
+
+  </body>
+</html>
